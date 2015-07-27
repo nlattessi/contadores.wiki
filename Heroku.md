@@ -6,3 +6,9 @@ Instalar el [Heroku Toolbelt](https://www.google.com.ar/url?sa=t&rct=j&q=&esrc=s
 heroku git:remote -a contadores-dev
 
 git push heroku master
+
+Documentación de Heroku
+https://devcenter.heroku.com/articles/git#creating-a-heroku-remote
+
+Link a la aplicación deployada
+[Contadores Deployada](http://contadores-dev.herokuapp.com/)
