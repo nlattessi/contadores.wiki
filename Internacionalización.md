@@ -7,4 +7,6 @@ Para que use la versión en español en el  archivo
 app/config/parameters.yml
 
 hay que poner 
-locale: es
+`locale: e`
+
+[Para revisar en error no-backup](https://openclassrooms.com/forum/sujet/symfony2-translator)
